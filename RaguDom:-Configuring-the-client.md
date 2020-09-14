@@ -17,7 +17,7 @@ The script above required transpilation.
 
 # CDN
 
-If you don't want to setup the webpack by yourself, you can just use the [https://www.jsdelivr.com/package/npm/ragu-dom?version=latest](jsdelivr CDN).
+If you don't want to setup the webpack by yourself, you can just use the [jsdelivr CDN](https://www.jsdelivr.com/package/npm/ragu-dom?version=latest).
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/ragu-dom@latest/ragu-dom.js"></script>
