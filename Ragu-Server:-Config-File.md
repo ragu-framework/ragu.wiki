@@ -37,11 +37,11 @@ Watch for component changes to recompile.
 ## compiler.assetsPrefix: `string`
 The URL prefix of your components. **ie: http://localhost:3101/component-assets/** 
 
-## compiler.output.node: `string`
-The path from your components compiled to node. **ie: path.join(__dirname, 'compiled/node_components')**
+## compiler.output.view: `string`
+The path from your server-side components part, compiled to node. **ie: path.join(__dirname, 'compiled/view_components')**
 
-## compiler.output.browser: `string`
-The path from your components compiled to node. **ie: path.join(__dirname, 'compiled/browser_components')**
+## compiler.output.hydrate: `string`
+The path from your components compiled to node. **ie: path.join(__dirname, 'compiled/hydrate_components')**
 
 ## compiler.webpack.nodeConfig: `webpack.Configuration`
 A custom webpack configuration to compile your components to a node environment.
