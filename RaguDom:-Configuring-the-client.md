@@ -13,7 +13,17 @@ const {registerRaguComponent} = require("ragu-dom");
 registerRaguComponent();
 ```
 
-The script above required transpilation. Take a look at the example repository: https://github.com/carlosmaniero/ragu-pokemon-ecommerce
+The script above required transpilation.
+
+If you don't want to setup the webpack by yourself, you can just use the [https://www.jsdelivr.com/package/npm/ragu-dom?version=latest](jsdelivr CDN).
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/ragu-dom@latest/ragu-dom.js"></script>
+<script>
+  RaguDOM.registerRaguComponent();
+</script>
+```
+
 
 ## Rendering components:
 
