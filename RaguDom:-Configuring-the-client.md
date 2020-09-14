@@ -15,6 +15,8 @@ registerRaguComponent();
 
 The script above required transpilation.
 
+# CDN
+
 If you don't want to setup the webpack by yourself, you can just use the [https://www.jsdelivr.com/package/npm/ragu-dom?version=latest](jsdelivr CDN).
 
 ```html
