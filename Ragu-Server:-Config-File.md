@@ -43,8 +43,8 @@ The path from your server-side components part, compiled to node. **ie: path.joi
 ## compiler.output.hydrate: `string`
 The path from your components compiled to node. **ie: path.join(__dirname, 'compiled/hydrate_components')**
 
-## compiler.webpack.nodeConfig: `webpack.Configuration`
+## compiler.webpack.view: `webpack.Configuration`
 A custom webpack configuration to compile your components to a node environment.
 
-## compiler.webpack.browserConfig: `webpack.Configuration`
-A custom webpack configuration to compile your node components to a browser environment.
+## compiler.webpack.hydrate: `webpack.Configuration`
+A custom webpack configuration to compile your components to a browser environment.
