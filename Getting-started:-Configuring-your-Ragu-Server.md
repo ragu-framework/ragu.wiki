@@ -51,10 +51,14 @@ export default {
 ## Starting the server
 
 ```bash
-npm run ragu-server:run
+npm run dev
+```
 
-# OR with you want to automatically re-compile components when component change.
-npm run ragu-server:dev
+## Production server
+
+```bash
+npm run build
+npm run start
 ```
 
 Check the component live http://localhost:3101/preview/hello-world/?name=World
