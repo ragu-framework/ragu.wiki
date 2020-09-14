@@ -22,7 +22,7 @@ And add this entry at you `package.json`:
 }
 ```
 
-## Creating our first component
+## Create your first component
 
 Start creating a file called `components/hello-world/index.js`.
 
