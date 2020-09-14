@@ -17,7 +17,9 @@ And add this entry at you `package.json`:
 ```json
 {
   "scripts": {
-     "ragu-server:run": "ragu-server run"
+     "build": "ragu-server build"
+     "start": "ragu-server run",
+     "dev": "ragu-server dev",
   }
 }
 ```
