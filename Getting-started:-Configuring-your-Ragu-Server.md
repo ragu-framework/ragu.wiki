@@ -24,7 +24,7 @@ And add this entry at you `package.json`:
 
 ## Create your first component
 
-Start creating a file called `components/hello-world/index.js`.
+Start creating a file called `components/hello-world/view.js`.
 
 ```javascript
 export default {
@@ -32,7 +32,14 @@ export default {
     return {
       html: `<h1>Hello, ${name}</h1>`
     }
-  },
+  }
+}
+```
+
+Also we need an hydration file `components/hello-world/hydrate.js`.
+
+```javascript
+export default {
   hydrate(el, {name}) {
     el.addEventListener('click', () => alert('Hello, ${name}!'));
   }
@@ -45,8 +52,7 @@ export default {
 npm run ragu-server:run
 
 # OR with you want to automatically re-compile components when component change.
-WATCH_MODE=true npm run ragu-server:run
+npm run ragu-server:dev
 ```
 
-Check the component live http://localhost:3101/preview/hello-world/?name=world
-
+Check the component live http://localhost:3101/preview/hello-world/?name=World
